@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WEAPON X</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="floor"></div>
+<nav>
+  <div class="logo">WEAPON X</div>
+  <ul>
+    <li><a href="#home">Home</a></li><li><a href="#arsenal">Arsenal</a></li>
+    <li><a href="#tech">Tech</a></li><li><a href="#missions">Missions</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+<main>
+  <section class="page" id="home">
+    <div class="hero">
+      <div>
+        <h1>WEAPON<br><span>X</span></h1>
+        <p class="lead">A fictional next-generation tactical research lab. Cutting-edge concept gear, engineered in the dark and rendered in 3D.</p>
+        <a class="btn" href="#arsenal">ENTER ARSENAL</a>
+        <div class="stats">
+          <div><b data-n="12">0</b><small>PROTOTYPES</small></div>
+          <div><b data-n="48">0</b><small>MISSIONS</small></div>
+          <div><b data-n="99">0</b><small>SUCCESS %</small></div>
+        </div>
+      </div>
+      <div class="scene"><div class="cube" id="cube">
+        <div class="face f1">X</div><div class="face f2">X</div><div class="face f3">X</div>
+        <div class="face f4">X</div><div class="face f5">X</div><div class="face f6">X</div>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="page" id="arsenal">
+    <h2>The <span>Arsenal</span></h2>
+    <p class="lead">Six concept systems from our design lab. Move your mouse over a card to tilt it in 3D.</p>
+    <div class="grid">
+      <div class="tilt"><span class="ic">⚡</span><h3>PULSE BLADE</h3><p>Energy-edged concept blade with a glowing core and lightweight alloy frame.</p></div>
+      <div class="tilt"><span class="ic">🛡️</span><h3>AEGIS SHELL</h3><p>Modular armour plating designed for strength with minimal weight.</p></div>
+      <div class="tilt"><span class="ic">🎯</span><h3>HAWK SCOPE</h3><p>Smart targeting visor with a heads-up display and night vision.</p></div>
+      <div class="tilt"><span class="ic">🚁</span><h3>GHOST DRONE</h3><p>Silent scout drone with AI navigation and a 40-minute flight time.</p></div>
+      <div class="tilt"><span class="ic">🧬</span><h3>NANO SUIT</h3><p>Flexible smart fabric that adapts to heat, cold and impact.</p></div>
+      <div class="tilt"><span class="ic">🔋</span><h3>CORE CELL</h3><p>Compact power cell that charges to full in under ten minutes.</p></div>
+    </div>
+  </section>
+
+  <section class="page" id="tech">
+    <h2>Our <span>Technology</span></h2>
+    <p class="lead">The systems that power every Weapon X prototype. Hover the ring to pause it.</p>
+    <div class="ringwrap"><div class="ring" id="ring"></div></div>
+    <div class="bars" id="bars">
+      <div class="bar"><span>AI TARGETING</span><div class="track"><div class="fill" data-w="94"></div></div></div>
+      <div class="bar"><span>ENERGY EFFICIENCY</span><div class="track"><div class="fill" data-w="88"></div></div></div>
+      <div class="bar"><span>MATERIAL STRENGTH</span><div class="track"><div class="fill" data-w="97"></div></div></div>
+      <div class="bar"><span>STEALTH SYSTEMS</span><div class="track"><div class="fill" data-w="81"></div></div></div>
+    </div>
+  </section>
+
+  <section class="page" id="missions">
+    <h2>Mission <span>Log</span></h2>
+    <p class="lead">Key milestones in the Weapon X program.</p>
+    <div class="tl">
+      <div class="item"><small>PHASE 01</small><h3>Project Genesis</h3><p>The research team forms and the first X-series concepts are sketched.</p></div>
+      <div class="item"><small>PHASE 02</small><h3>Prototype Alpha</h3><p>First working models pass lab stress tests.</p></div>
+      <div class="item"><small>PHASE 03</small><h3>Field Trials</h3><p>Gear is tested in extreme heat, cold and altitude.</p></div>
+      <div class="item"><small>PHASE 04</small><h3>Global Launch</h3><p>Production begins and the Arsenal goes worldwide.</p></div>
+    </div>
+  </section>
+
+  <section class="page" id="contact">
+    <h2>Contact <span>HQ</span></h2>
+    <p class="lead">Send a transmission to the Weapon X team.</p>
+    <div class="box">
+      <input id="nm" placeholder="Your name">
+      <input id="em" placeholder="Your email">
+      <textarea id="tx" rows="4" placeholder="Your message"></textarea>
+      <button class="btn" id="send">TRANSMIT</button>
+      <div id="msg"></div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 WEAPON X · FICTIONAL CONCEPT PROJECT</footer>
+
+<script src="script.js">
+
+</script>
+</body>
+</html>
