@@ -13,10 +13,15 @@ function route(){
 window.addEventListener("hashchange",route);
 
 // ---------- Counters ----------
+var counterTimers=[];
 function counters(){
+  counterTimers.forEach(function(timer){clearInterval(timer)});
+  counterTimers=[];
   document.querySelectorAll("[data-n]").forEach(function(el){
     var t=+el.dataset.n,c=0,s=Math.max(1,Math.ceil(t/40));
+    el.textContent="0";
     var i=setInterval(function(){c+=s;if(c>=t){c=t;clearInterval(i)}el.textContent=c},35);
+    counterTimers.push(i);
   });
 }
 
@@ -40,13 +45,15 @@ document.querySelectorAll(".tilt").forEach(function(c){
 });
 
 // ---------- Cube follows mouse ----------
-var scene=document.querySelector(".scene"),cube=document.getElementById("cube");
+var scene=document.querySelector(".scene"),cube=document.getElementById("cube"),cubeWrap=document.getElementById("cube-wrap");
 scene.addEventListener("mousemove",function(e){
   var r=scene.getBoundingClientRect();
   cube.style.animationPlayState="paused";
-  cube.style.transform="rotateX("+(-((e.clientY-r.top)/r.height-.5)*160)+"deg) rotateY("+(((e.clientX-r.left)/r.width-.5)*360)+"deg)";
+  var x=((e.clientX-r.left)/r.width-.5)*18;
+  var y=-((e.clientY-r.top)/r.height-.5)*18;
+  cubeWrap.style.transform="rotateX("+y+"deg) rotateY("+x+"deg)";
 });
-scene.addEventListener("mouseleave",function(){cube.style.transform="";cube.style.animationPlayState="running"});
+scene.addEventListener("mouseleave",function(){cubeWrap.style.transform="";cube.style.animationPlayState="running"});
 
 // ---------- Contact ----------
 document.getElementById("send").addEventListener("click",function(){
